@@ -1,2 +1,2 @@
-# AI-ML-Prolog-Practicals-4.
+# AI-ML-Prolog-Practicals.
 12 AI/ML practicals implemented using Prolog.
